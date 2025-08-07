@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumini Estética Avançada | Beleza que emana de você</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Raleway:wght@100;300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .title-font {
+            font-family: 'Raleway', sans-serif;
+        }
+        .shimmer {
+            position: relative;
+            overflow: hidden;
+        }
+        .shimmer::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            animation: shimmer 3s infinite;
+        }
+        @keyframes shimmer {
+            100% {
+                left: 100%;
+            }
+        }
+        .hero-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+        .treatment-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .before-after-img {
+            transition: all 0.3s ease;
+        }
+        .before-after-img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header/Navigation -->
+    <header class="fixed w-full z-50 bg-white bg-opacity-90 shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="shimmer text-2xl title-font font-light text-pink-400 mr-2">Lumini</div>
+                <div class="text-xl title-font font-light text-gray-700">Estética Avançada</div>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-700 hover:text-pink-400 transition">Início</a>
+                <a href="#tratamentos" class="text-gray-700 hover:text-pink-400 transition">Tratamentos</a>
+                <a href="#resultados" class="text-gray-700 hover:text-pink-400 transition">Resultados</a>
+                <a href="#equipe" class="text-gray-700 hover:text-pink-400 transition">Equipe</a>
+                <a href="#contato" class="text-gray-700 hover:text-pink-400 transition">Contato</a>
+            </nav>
+            <div class="hidden md:block">
+                <a href="#agendar" class="bg-gradient-to-r from-pink-300 to-pink-400 text-white px-6 py-2 rounded-full shadow-md hover:shadow-lg transition">Agendar Consulta</a>
+            </div>
+            <button class="md:hidden text-gray-700 text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+        <section id="home" class="relative h-screen flex items-center justify-center text-center overflow-hidden pt-16 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?...');">
+            <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+                <div class="relative z-10 px-4 max-w-4xl mx-auto">
+                <h1 class="shimmer text-5xl md:text-7xl title-font font-light text-white mb-4">Lumini Estética Avançada</h1>
+                <p class="text-xl md:text-2xl text-white mb-8">A beleza que emana de você</p>
+                <a href="#agendar" class="bg-gradient-to-r from-pink-300 to-pink-400 text-white px-8 py-3 rounded-full text-lg shadow-md hover:shadow-lg transition inline-block">Agendar Consulta</a>
+            </div>
+        </section>
+
+    <!-- Popular Treatments -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl title-font text-center text-gray-800 mb-12">Nossos Tratamentos Mais Procurados</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Treatment 1 -->
+                <div class="treatment-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="h-48 bg-gradient-to-br from-pink-50 to-pink-100 flex items-center justify-center">
+                        <i class="fas fa-face-smile text-6xl text-pink-400"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl title-font text-gray-800 mb-2">Harmonização Facial</h3>
+                        <p class="text-gray-600 mb-4">Técnicas avançadas para equilibrar as proporções faciais, realçando sua beleza natural.</p>
+                        <a href="#" class="text-pink-400 hover:text-pink-500 flex items-center transition">
+                            Saiba mais <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Treatment 2 -->
+                <div class="treatment-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="h-48 bg-gradient-to-br from-pink-50 to-pink-100 flex items-center justify-center">
+                        <i class="fas fa-syringe text-6xl text-pink-400"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl title-font text-gray-800 mb-2">Botox & Preenchimentos</h3>
+                        <p class="text-gray-600 mb-4">Redução de rugas e linhas de expressão com resultados naturais e duradouros.</p>
+                        <a href="#" class="text-pink-400 hover:text-pink-500 flex items-center transition">
+                            Saiba mais <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Treatment 3 -->
+                <div class="treatment-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+                    <div class="h-48 bg-gradient-to-br from-pink-50 to-pink-100 flex items-center justify-center">
+                        <i class="fas fa-spa text-6xl text-pink-400"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl title-font text-gray-800 mb-2">Tratamentos Corporais</h3>
+                        <p class="text-gray-600 mb-4">Técnicas avançadas para modelagem corporal, redução de medidas e celulite.</p>
+                        <a href="#" class="text-pink-400 hover:text-pink-500 flex items-center transition">
+                            Saiba mais <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before & After Gallery -->
+    <section id="resultados" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl title-font text-center text-gray-800 mb-4">Resultados Reais</h2>
+            <p class="text-center text-gray-600 mb-12">Veja a transformação de nossos clientes</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <!-- Before/After 1 -->
+                <div class="grid grid-cols-2 gap-0 overflow-hidden rounded-lg shadow-md">
+                    <div class="relative h-64 before-after-img bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?...')">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white font-bold">ANTES</span>
+                        </div>
+                    </div>
+                            <div class="relative h-64 before-after-img bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1531123897727-8f129e1688ce?...')">
+                            <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white font-bold">DEPOIS</span>
+                </div>
+                    </div>
+                </div>
+                
+                <!-- Before/After 2 -->
+                <div class="grid grid-cols-2 gap-0 overflow-hidden rounded-lg shadow-md">
+                    <div class="relative h-64 before-after-img bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?...')">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white font-bold">ANTES</span>
+                        </div>
+                    </div>
+                            <div class="relative h-64 before-after-img bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1531123897727-8f129e1688ce?...')">
+                            <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white font-bold">DEPOIS</span>
+                </div>
+                    </div>
+                </div>
+                
+                <!-- Before/After 3 -->
+                <div class="grid grid-cols-2 gap-0 overflow-hidden rounded-lg shadow-md">
+                    <div class="relative h-64 before-after-img bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?...')">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white font-bold">ANTES</span>
+                        </div>
+                    </div>
+                            <div class="relative h-64 before-after-img bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1531123897727-8f129e1688ce?...')">
+                            <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <span class="text-white font-bold">DEPOIS</span>
+                </div>
+                    </div>
+                </div>
+            
+            </div>
+
+                    <div class="text-center">
+                    <a href="#" class="inline-block border-2 border-pink-400 text-pink-400 px-6 py-2 rounded-full hover:bg-pink-400 hover:text-white transition">Ver Mais Resultados</a>
+                    </div>
+
+                    <div class="mt-12 bg-white p-6 rounded-lg shadow-sm max-w-3xl mx-auto">
+                        <p class="text-gray-600 text-sm italic text-center">
+                    <i class="fas fa-info-circle text-pink-400 mr-2"></i>
+                    Todas as imagens são ia.
+                        </p>
+                    </div>
+                </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="equipe" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl title-font text-center text-gray-800 mb-12">Nossa Equipe de Especialistas</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Team Member 1 -->
+                <div class="text-center">
+                    <div class="w-48 h-48 mx-auto rounded-full overflow-hidden border-4 border-pink-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Dra. Ana Luiza" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl title-font text-gray-800 mb-1">Dra. Ana Luiza</h3>
+                    <p class="text-pink-400 mb-2">Dermatologista</p>
+                    <p class="text-gray-600 text-sm max-w-xs mx-auto">Formada pela USP com especialização em estética avançada. Mais de 15 anos de experiência em harmonização facial.</p>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="text-center">
+                    <div class="w-48 h-48 mx-auto rounded-full overflow-hidden border-4 border-pink-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da60341?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=764&q=80" alt="Dra. Carolina" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl title-font text-gray-800 mb-1">Dra. Carolina</h3>
+                    <p class="text-pink-400 mb-2">Especialista em Estética</p>
+                    <p class="text-gray-600 text-sm max-w-xs mx-auto">Pós-graduada em medicina estética pela UNIFESP. Expert em tratamentos corporais e redução de medidas.</p>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="text-center">
+                    <div class="w-48 h-48 mx-auto rounded-full overflow-hidden border-4 border-pink-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Dr. Rafael" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl title-font text-gray-800 mb-1">Dr. Rafael</h3>
+                    <p class="text-pink-400 mb-2">Cirurgião Plástico</p>
+                    <p class="text-gray-600 text-sm max-w-xs mx-auto">Membro da Sociedade Brasileira de Cirurgia Plástica. Especialista em procedimentos minimamente invasivos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-16 bg-gradient-to-br from-pink-50 to-pink-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl title-font text-center text-gray-800 mb-12">Entre em Contato</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Contact Form -->
+                <div class="bg-white p-8 rounded-lg shadow-md">
+                    <h3 class="text-xl title-font text-gray-800 mb-6">Agende sua Consulta</h3>
+                    <form>
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-700 mb-2">Nome Completo</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-400">
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-700 mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-400">
+                        </div>
+                        <div class="mb-4">
+                            <label for="phone" class="block text-gray-700 mb-2">Telefone</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-400">
+                        </div>
+                        <div class="mb-4">
+                            <label for="message" class="block text-gray-700 mb-2">Mensagem</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-400"></textarea>
+                        </div>
+                        <button type="submit" class="bg-gradient-to-r from-pink-300 to-pink-400 text-white px-6 py-3 rounded-full w-full hover:shadow-lg transition">Enviar Mensagem</button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <div class="bg-white p-8 rounded-lg shadow-md mb-8">
+                        <h3 class="text-xl title-font text-gray-800 mb-4">Informações de Contato</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-pink-400 mt-1 mr-4"></i>
+                                <p>Av. Paulista, 1000 - São Paulo, SP</p>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-phone-alt text-pink-400 mr-4"></i>
+                                <p>(11) 9999-9999</p>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fab fa-whatsapp text-pink-400 mr-4"></i>
+                                <p>(11) 99999-9999</p>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-envelope text-pink-400 mr-4"></i>
+                                <p>contato@luminiestetica.com.br</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <h3 class="text-xl title-font text-gray-800 mb-4">Horário de Funcionamento</h3>
+                        <div class="space-y-2">
+                            <div class="flex justify-between">
+                                <span>Segunda a Sexta</span>
+                                <span>09:00 - 19:00</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Sábado</span>
+                                <span>09:00 - 15:00</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Domingo</span>
+                                <span>Fechado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map -->
+    <div class="h-96 w-full">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.197584455786!2d-46.65867592468635!3d-23.56134757880138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59ceb1eb771f%3A0xe904f6a669744da1!2sAv.%20Paulista%2C%201000%20-%20Bela%20Vista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2001310-100!5e0!3m2!1spt-BR!2sbr!4v1689872742053!5m2!1spt-BR!2sbr" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="shimmer text-2xl title-font font-light text-pink-300 mb-2">Lumini</div>
+                    <div class="text-xl title-font font-light text-gray-300 mb-4">Estética Avançada</div>
+                    <p class="text-gray-400 text-sm">Sua jornada para a beleza e confiança começa aqui.</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg title-font mb-4">Tratamentos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-pink-300 transition text-sm">Harmonização Facial</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-pink-300 transition text-sm">Botox & Preenchimentos</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-pink-300 transition text-sm">Tratamentos Corporais</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-pink-300 transition text-sm">Tecnologia a Laser</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg title-font mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-400 hover:text-pink-300 transition text-sm">Início</a></li>
+                        <li><a href="#tratamentos" class="text-gray-400 hover:text-pink-300 transition text-sm">Tratamentos</a></li>
+                        <li><a href="#resultados" class="text-gray-400 hover:text-pink-300 transition text-sm">Resultados</a></li>
+                        <li><a href="#equipe" class="text-gray-400 hover:text-pink-300 transition text-sm">Equipe</a></li>
+                        <li><a href="#contato" class="text-gray-400 hover:text-pink-300 transition text-sm">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg title-font mb-4">Redes Sociais</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-pink-400 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-pink-400 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center hover:bg-pink-400 transition">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                    <p class="text-gray-400 text-sm">Siga-nos para dicas e novidades</p>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2023 Lumini Estética Avançada. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="#" class="fixed bottom-8 right-8 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <script>
+        // Simple script for mobile menu toggle (would be expanded in a real implementation)
+        document.querySelector('button.md\\:hidden').addEventListener('click', function() {
+            // This would toggle a mobile menu in a complete implementation
+            alert('Menu mobile seria aberto aqui em uma implementação completa');
+        });
+    </script>
+</body>
+</html>
